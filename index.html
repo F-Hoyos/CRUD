@@ -1,0 +1,38 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Nova</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        Biblioteca Nova | Fecha: <span id="fecha"></span>
+    </header>
+
+    <div class="container"> 
+        <div class="panel">
+            <h2>Registrar Libro</h2>
+            <div class="input-group">
+                <input type="text" id="tituloLibro" placeholder="Título del libro">
+                <input type="text" id="autorLibro" placeholder="Autor">
+                <button onclick="agregarLibro()">Registrar Libro <i class="fa-solid fa-book"></i></button>
+            </div>
+            <div id="listaLibros"></div>
+        </div>
+
+        <div class="panel">
+            <h2>Registrar Lector</h2>
+            <div class="input-group">
+                <input type="text" id="nombreLector" placeholder="Nombre del lector">
+                <input type="text" id="tipoLector" placeholder="Tipo (Estudiante, Docente)">
+                <button onclick="agregarLector()">Registrar Lector <i class="fa-solid fa-user"></i></button>
+            </div>
+            <div id="listaLectores"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
